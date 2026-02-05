@@ -1,0 +1,62 @@
+{
+    "grace": {
+        "term": "Grace",
+        "definition": "God's unearned, undeserved favor and love. It's receiving good things we don't deserve (like forgiveness and eternal life) instead of punishment we do deserve.",
+        "scripture": "Ephesians 2:8-9",
+        "simpleExplanation": "Think of grace like a gift you could never earn or buy. No matter how hard you try to be good, you can't earn God's love—He freely gives it because that's who He is."
+    },
+    "sin": {
+        "term": "Sin",
+        "definition": "Anything that goes against God's perfect character and commands. Sin separates us from God.",
+        "scripture": "Romans 3:23",
+        "simpleExplanation": "Sin is missing the mark of God's perfection. It's not just bad actions, but anything—thoughts, words, or deeds—that falls short of God's holy standard. We all sin, which is why we all need Jesus."
+    },
+    "faith": {
+        "term": "Faith",
+        "definition": "Trust and confidence in God and His promises, even when we can't see the outcome. It's believing God is who He says He is and will do what He promises.",
+        "scripture": "Hebrews 11:1",
+        "simpleExplanation": "Faith is trusting God like a child trusts a loving parent. You don't have to see everything to believe—you trust because you know God is faithful and good."
+    },
+    "salvation": {
+        "term": "Salvation",
+        "definition": "Being saved from sin and its consequences (eternal separation from God) through faith in Jesus Christ.",
+        "scripture": "Acts 4:12",
+        "simpleExplanation": "Salvation means being rescued. Jesus saves us from sin and death, giving us forgiveness and the promise of eternal life with God. It's a free gift received by believing in Jesus."
+    },
+    "worship": {
+        "term": "Worship",
+        "definition": "Honoring, praising, and giving worth to God. Worship is expressing love and devotion to God with our whole lives, not just through songs.",
+        "scripture": "John 4:24",
+        "simpleExplanation": "Worship is showing God how valuable He is to you. It's not just singing on Sundays—it's living every day in a way that honors God and reflects His worth."
+    },
+    "redemption": {
+        "term": "Redemption",
+        "definition": "Being bought back or rescued from slavery to sin. Jesus paid the price (His own blood) to redeem us.",
+        "scripture": "Ephesians 1:7",
+        "simpleExplanation": "Redemption is like being bought out of slavery and set free. Jesus paid the ultimate price with His life to free us from sin's control and bring us back to God."
+    },
+    "sanctification": {
+        "term": "Sanctification",
+        "definition": "The ongoing process of becoming more like Jesus. After salvation, God's Spirit works in us to make us holy.",
+        "scripture": "1 Thessalonians 5:23",
+        "simpleExplanation": "Sanctification is growing more like Jesus over time. It's not instant—it's a journey. The Holy Spirit helps you become holier and more loving as you follow God."
+    },
+    "repentance": {
+        "term": "Repentance",
+        "definition": "Turning away from sin and turning toward God. It involves feeling sorry for sin and choosing to change direction.",
+        "scripture": "Acts 3:19",
+        "simpleExplanation": "Repentance means doing a U-turn from sin and running toward God. It's not just feeling bad—it's deciding to change your behavior and go God's way instead."
+    },
+    "gospel": {
+        "term": "Gospel",
+        "definition": "The 'good news' of Jesus Christ—that He died for our sins and rose from the dead to give us eternal life.",
+        "scripture": "1 Corinthians 15:3-4",
+        "simpleExplanation": "The Gospel is the best news ever: Jesus loves you, died to pay for your sins, and rose again so you can have a relationship with God forever. That's the heart of Christianity."
+    },
+    "holyspirit": {
+        "term": "Holy Spirit",
+        "definition": "The third person of the Trinity (God the Father, Son, and Holy Spirit). The Holy Spirit lives in believers, guiding, teaching, and empowering them.",
+        "scripture": "John 14:26",
+        "simpleExplanation": "The Holy Spirit is God's presence living inside you. He guides you, teaches you truth, comforts you, and gives you power to live for Jesus. He's your Helper and Friend."
+    }
+}

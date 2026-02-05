@@ -1,0 +1,234 @@
+[
+    {
+        "id": "who-is-jesus",
+        "title": "Who Is Jesus?",
+        "description": "Discover the person, teachings, and mission of Jesus Christ through Scripture.",
+        "difficulty": "beginner",
+        "lessons": [
+            {
+                "id": "lesson-1",
+                "title": "Why Jesus Came",
+                "content": "Jesus came to earth with a specific mission: to reconcile humanity with God. He didn't come as a conquering king, but as a humble servant who would give His life for others.",
+                "scripture": "Luke 19:10",
+                "verses": [
+                    "For the Son of Man came to seek and to save the lost."
+                ],
+                "reflection": "God's love is so great that He sent Jesus specifically to find and save you. How does knowing Jesus came specifically for you change your understanding of God's love?",
+                "prayer": "Thank Jesus for coming to earth specifically to seek and save you. Ask Him to help you understand His mission more deeply.",
+                "insights": [
+                    "Jesus' mission was intentional and focused on salvation",
+                    "He came not for the righteous, but for the lost",
+                    "This shows God's proactive love for humanity"
+                ]
+            },
+            {
+                "id": "lesson-2",
+                "title": "His Teachings",
+                "content": "Jesus taught with authority unlike anyone before Him. His Sermon on the Mount reveals God's kingdom values: mercy, humility, peacemaking, and purity of heart.",
+                "scripture": "Matthew 5:1-12",
+                "verses": [
+                    "You are the salt of the earth... You are the light of the world."
+                ],
+                "reflection": "Jesus calls His followers to be salt and light. What does this mean for how you live your daily life?",
+                "prayer": "Ask God to help you live out Jesus' teachings in practical ways. Pray for wisdom to be salt and light in your community.",
+                "insights": [
+                    "Jesus' teachings focus on the heart, not just outward actions",
+                    "Kingdom values often contrast with worldly values",
+                    "Following Jesus means transformation from the inside out"
+                ]
+            },
+            {
+                "id": "lesson-3",
+                "title": "The Cross",
+                "content": "The cross is central to Christianity. Jesus willingly gave His life as a sacrifice for our sins, taking the punishment we deserved so we could be forgiven and reconciled to God.",
+                "scripture": "John 3:16",
+                "verses": [
+                    "For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life."
+                ],
+                "reflection": "The cross demonstrates God's love and justice together. What does Jesus' sacrifice on the cross mean to you personally?",
+                "prayer": "Thank Jesus for His sacrifice. Confess any sins and receive His forgiveness. Ask Him to help you live in gratitude for what He's done.",
+                "insights": [
+                    "The cross was God's plan for salvation",
+                    "Jesus' death paid the price for sin",
+                    "His sacrifice makes relationship with God possible"
+                ]
+            },
+            {
+                "id": "lesson-4",
+                "title": "The Resurrection",
+                "content": "Three days after His death, Jesus rose from the dead, proving His power over sin and death. The resurrection is the foundation of Christian faith and our hope for eternal life.",
+                "scripture": "1 Corinthians 15:3-4",
+                "verses": [
+                    "Christ died for our sins... he was buried... he was raised on the third day according to the Scriptures."
+                ],
+                "reflection": "The resurrection proves Jesus is who He claimed to be. How does the reality of the resurrection impact your hope and daily life?",
+                "prayer": "Praise Jesus for defeating death. Thank Him for the hope of resurrection and eternal life. Ask Him to fill you with resurrection power.",
+                "insights": [
+                    "The resurrection validates everything Jesus taught",
+                    "It proves Jesus' power over death",
+                    "It gives believers hope for their own resurrection"
+                ]
+            },
+            {
+                "id": "lesson-5",
+                "title": "Following Him Today",
+                "content": "Jesus calls us to follow Him daily. This means trusting Him, obeying His teachings, and allowing the Holy Spirit to transform us into His likeness.",
+                "scripture": "Matthew 16:24",
+                "verses": [
+                    "If anyone would come after me, let him deny himself and take up his cross and follow me."
+                ],
+                "reflection": "Following Jesus requires surrender and commitment. What does it look like for you to 'take up your cross' and follow Jesus in your current circumstances?",
+                "prayer": "Surrender your life to Jesus. Ask Him to show you what it means to follow Him daily. Pray for strength to obey even when it's difficult.",
+                "insights": [
+                    "Following Jesus is a daily decision",
+                    "It requires denying self and surrendering to Him",
+                    "The Holy Spirit empowers us to follow Jesus"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "how-to-pray",
+        "title": "How to Pray",
+        "description": "Learn the basics of prayer and develop a meaningful conversation with God.",
+        "difficulty": "beginner",
+        "lessons": [
+            {
+                "id": "lesson-1",
+                "title": "Prayer Is Conversation",
+                "content": "Prayer isn't a ritual or formula—it's talking with God. He wants to hear from you, and He listens with love and care.",
+                "scripture": "Psalm 145:18",
+                "verses": [
+                    "The LORD is near to all who call on him, to all who call on him in truth."
+                ],
+                "reflection": "Do you see prayer as a duty or a conversation? How might viewing prayer as talking with a loving Father change your prayer life?",
+                "prayer": "Talk to God honestly about your day. Share your thoughts, feelings, and questions. Listen for His gentle response.",
+                "insights": [
+                    "God desires relationship, not religious performance",
+                    "Prayer is two-way communication",
+                    "Honesty matters more than eloquence"
+                ]
+            },
+            {
+                "id": "lesson-2",
+                "title": "The Lord's Prayer",
+                "content": "Jesus taught His disciples a model for prayer. It includes worship, surrender, requests, confession, and protection.",
+                "scripture": "Matthew 6:9-13",
+                "verses": [
+                    "Our Father in heaven, hallowed be your name..."
+                ],
+                "reflection": "The Lord's Prayer begins with worship and God's will, then moves to our needs. What does this order teach us about prayer priorities?",
+                "prayer": "Pray through the Lord's Prayer slowly, pausing on each phrase. Personalize it with your own words.",
+                "insights": [
+                    "Prayer begins with acknowledging who God is",
+                    "We pray for God's will before our wants",
+                    "Prayer includes confession and spiritual protection"
+                ]
+            },
+            {
+                "id": "lesson-3",
+                "title": "Praying Scripture",
+                "content": "One powerful way to pray is using God's Word. Praying Scripture aligns our hearts with God's will and strengthens our faith.",
+                "scripture": "Psalm 119:105",
+                "verses": [
+                    "Your word is a lamp to my feet and a light to my path."
+                ],
+                "reflection": "When you pray using Scripture, you're praying God's own words back to Him. Try taking a verse and turning it into a prayer.",
+                "prayer": "Choose a verse that speaks to you. Pray it over your life, family, or circumstances. Let God's Word shape your prayers.",
+                "insights": [
+                    "Scripture provides language for prayer",
+                    "Praying God's Word builds faith",
+                    "It helps us pray according to God's will"
+                ]
+            },
+            {
+                "id": "lesson-4",
+                "title": "Listening to God",
+                "content": "Prayer isn't just talking—it's also listening. God speaks through His Word, the Holy Spirit, and sometimes in gentle whispers to our hearts.",
+                "scripture": "John 10:27",
+                "verses": [
+                    "My sheep hear my voice, and I know them, and they follow me."
+                ],
+                "reflection": "How often do you pause to listen in prayer? What practices help you hear God's voice more clearly?",
+                "prayer": "Spend time in silence before God. Ask Him to speak to you. Pay attention to impressions, Scripture that comes to mind, or a sense of peace.",
+                "insights": [
+                    "God desires to communicate with His children",
+                    "Listening requires quieting our minds and hearts",
+                    "God's voice aligns with Scripture and brings peace"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "understanding-grace",
+        "title": "Understanding Grace",
+        "description": "Explore the transformative power of God's grace in salvation and daily living.",
+        "difficulty": "intermediate",
+        "lessons": [
+            {
+                "id": "lesson-1",
+                "title": "What Is Grace?",
+                "content": "Grace is God's unearned, undeserved favor. It's receiving what we don't deserve (forgiveness and eternal life) instead of what we do deserve (judgment for sin).",
+                "scripture": "Ephesians 2:8-9",
+                "verses": [
+                    "For by grace you have been saved through faith. And this is not your own doing; it is the gift of God, not a result of works, so that no one may boast."
+                ],
+                "reflection": "Grace means you can't earn God's love—it's freely given. How does this truth free you from performance and striving?",
+                "prayer": "Thank God for His grace. Ask Him to help you truly grasp that salvation is a gift, not something earned.",
+                "insights": [
+                    "Grace is completely unearned",
+                    "It's God's gift, not a reward for good behavior",
+                    "Grace removes pride and instills gratitude"
+                ]
+            },
+            {
+                "id": "lesson-2",
+                "title": "Grace and Freedom",
+                "content": "Grace doesn't give us license to sin—it frees us from sin's power. When we understand God's love, we want to please Him, not out of fear, but out of love.",
+                "scripture": "Romans 6:14",
+                "verses": [
+                    "For sin will have no dominion over you, since you are not under law but under grace."
+                ],
+                "reflection": "How does understanding grace (not rules) motivate you to live for God? Does fear or love drive your obedience?",
+                "prayer": "Ask God to help you live in the freedom of grace without using it as an excuse to sin. Pray for a heart that loves holiness.",
+                "insights": [
+                    "Grace empowers us to overcome sin",
+                    "Freedom in Christ isn't freedom to sin, but freedom from sin",
+                    "Love is a stronger motivator than fear"
+                ]
+            },
+            {
+                "id": "lesson-3",
+                "title": "Living by Grace",
+                "content": "Every day we need God's grace—not just for salvation, but for strength, wisdom, patience, and love. Grace sustains us in every moment.",
+                "scripture": "2 Corinthians 12:9",
+                "verses": [
+                    "My grace is sufficient for you, for my power is made perfect in weakness."
+                ],
+                "reflection": "Where do you need God's grace today? How can you rely on His strength instead of your own?",
+                "prayer": "Bring your weaknesses, struggles, and challenges to God. Ask for His grace to be sufficient in those areas.",
+                "insights": [
+                    "Grace isn't just for salvation—it's for daily living",
+                    "God's power shows up in our weakness",
+                    "We can approach God confidently, knowing He gives grace"
+                ]
+            },
+            {
+                "id": "lesson-4",
+                "title": "Extending Grace",
+                "content": "Because we've received grace, we're called to extend it to others. This means forgiving, showing patience, and loving unconditionally.",
+                "scripture": "Colossians 3:13",
+                "verses": [
+                    "As the Lord has forgiven you, so you also must forgive."
+                ],
+                "reflection": "Who in your life needs your grace and forgiveness? How can you reflect the grace you've received from God?",
+                "prayer": "Ask God to reveal anyone you need to forgive. Pray for the strength to extend grace as freely as you've received it.",
+                "insights": [
+                    "Grace received should lead to grace extended",
+                    "Forgiveness reflects God's character",
+                    "Loving others flows from understanding God's love for us"
+                ]
+            }
+        ]
+    }
+]

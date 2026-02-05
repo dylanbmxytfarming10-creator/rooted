@@ -1,0 +1,388 @@
+[
+    {
+        "id": "new-to-bible",
+        "name": "New to the Bible",
+        "description": "A gentle introduction to Scripture, starting with the life of Jesus and key Old Testament stories.",
+        "difficulty": "beginner",
+        "estimatedWeeks": 12,
+        "readings": [
+            {
+                "book": "John",
+                "chapter": 1,
+                "title": "In the Beginning Was the Word"
+            },
+            {
+                "book": "John",
+                "chapter": 2,
+                "title": "First Miracle and Temple Cleansing"
+            },
+            {
+                "book": "John",
+                "chapter": 3,
+                "title": "Born Again - Nicodemus"
+            },
+            {
+                "book": "John",
+                "chapter": 4,
+                "title": "The Woman at the Well"
+            },
+            {
+                "book": "John",
+                "chapter": 5,
+                "title": "Healing at the Pool"
+            },
+            {
+                "book": "John",
+                "chapter": 6,
+                "title": "Bread of Life"
+            },
+            {
+                "book": "John",
+                "chapter": 7,
+                "title": "Living Water"
+            },
+            {
+                "book": "John",
+                "chapter": 8,
+                "title": "Light of the World"
+            },
+            {
+                "book": "John",
+                "chapter": 9,
+                "title": "Healing the Blind Man"
+            },
+            {
+                "book": "John",
+                "chapter": 10,
+                "title": "The Good Shepherd"
+            },
+            {
+                "book": "John",
+                "chapter": 11,
+                "title": "Lazarus Raised from Dead"
+            },
+            {
+                "book": "John",
+                "chapter": 12,
+                "title": "Triumphal Entry"
+            },
+            {
+                "book": "John",
+                "chapter": 13,
+                "title": "Washing Feet - Servanthood"
+            },
+            {
+                "book": "John",
+                "chapter": 14,
+                "title": "I Am the Way, Truth, Life"
+            },
+            {
+                "book": "John",
+                "chapter": 15,
+                "title": "The Vine and Branches"
+            },
+            {
+                "book": "John",
+                "chapter": 20,
+                "title": "The Resurrection"
+            },
+            {
+                "book": "Acts",
+                "chapter": 1,
+                "title": "Ascension and Waiting"
+            },
+            {
+                "book": "Acts",
+                "chapter": 2,
+                "title": "Pentecost - The Church Begins"
+            },
+            {
+                "book": "Genesis",
+                "chapter": 1,
+                "title": "Creation"
+            },
+            {
+                "book": "Genesis",
+                "chapter": 2,
+                "title": "Adam and Eve"
+            },
+            {
+                "book": "Genesis",
+                "chapter": 3,
+                "title": "The Fall"
+            },
+            {
+                "book": "Psalm",
+                "chapter": 23,
+                "title": "The Lord Is My Shepherd"
+            },
+            {
+                "book": "Psalm",
+                "chapter": 100,
+                "title": "Worship and Thanksgiving"
+            }
+        ]
+    },
+    {
+        "id": "who-is-jesus",
+        "name": "Learning Who Jesus Is",
+        "description": "Journey through the Gospels to discover Jesus' teachings, miracles, and sacrifice.",
+        "difficulty": "beginner",
+        "estimatedWeeks": 16,
+        "readings": [
+            {
+                "book": "Matthew",
+                "chapter": 1,
+                "title": "The Birth of Jesus"
+            },
+            {
+                "book": "Matthew",
+                "chapter": 5,
+                "title": "Sermon on the Mount - Beatitudes"
+            },
+            {
+                "book": "Matthew",
+                "chapter": 6,
+                "title": "Lord's Prayer and Trust"
+            },
+            {
+                "book": "Matthew",
+                "chapter": 7,
+                "title": "Building on the Rock"
+            },
+            {
+                "book": "Mark",
+                "chapter": 1,
+                "title": "Jesus' Baptism and Calling Disciples"
+            },
+            {
+                "book": "Mark",
+                "chapter": 2,
+                "title": "Healing and Forgiveness"
+            },
+            {
+                "book": "Mark",
+                "chapter": 4,
+                "title": "Parables of the Kingdom"
+            },
+            {
+                "book": "Luke",
+                "chapter": 10,
+                "title": "Good Samaritan"
+            },
+            {
+                "book": "Luke",
+                "chapter": 15,
+                "title": "Lost Sheep, Coin, and Prodigal Son"
+            },
+            {
+                "book": "Luke",
+                "chapter": 19,
+                "title": "Zacchaeus and Jesus' Mission"
+            },
+            {
+                "book": "John",
+                "chapter": 13,
+                "title": "Jesus Washes Feet"
+            },
+            {
+                "book": "John",
+                "chapter": 14,
+                "title": "I Am the Way"
+            },
+            {
+                "book": "John",
+                "chapter": 15,
+                "title": "Abide in the Vine"
+            },
+            {
+                "book": "Matthew",
+                "chapter": 26,
+                "title": "The Last Supper"
+            },
+            {
+                "book": "Matthew",
+                "chapter": 27,
+                "title": "The Crucifixion"
+            },
+            {
+                "book": "Matthew",
+                "chapter": 28,
+                "title": "The Resurrection"
+            },
+            {
+                "book": "Luke",
+                "chapter": 24,
+                "title": "Road to Emmaus"
+            },
+            {
+                "book": "John",
+                "chapter": 21,
+                "title": "Restoration of Peter"
+            }
+        ]
+    },
+    {
+        "id": "hard-times",
+        "name": "Growing Through Hard Times",
+        "description": "Find comfort, strength, and perspective through suffering with biblical wisdom.",
+        "difficulty": "intermediate",
+        "estimatedWeeks": 10,
+        "readings": [
+            {
+                "book": "Psalm",
+                "chapter": 23,
+                "title": "The Lord Is My Shepherd"
+            },
+            {
+                "book": "Psalm",
+                "chapter": 46,
+                "title": "God Is Our Refuge"
+            },
+            {
+                "book": "Psalm",
+                "chapter": 91,
+                "title": "God's Protection"
+            },
+            {
+                "book": "Psalm",
+                "chapter": 121,
+                "title": "My Help Comes from the Lord"
+            },
+            {
+                "book": "Job",
+                "chapter": 1,
+                "title": "Job's Testing Begins"
+            },
+            {
+                "book": "Job",
+                "chapter": 38,
+                "title": "God's Response - His Sovereignty"
+            },
+            {
+                "book": "Job",
+                "chapter": 42,
+                "title": "Job's Restoration"
+            },
+            {
+                "book": "Isaiah",
+                "chapter": 40,
+                "title": "Comfort and Strength"
+            },
+            {
+                "book": "Isaiah",
+                "chapter": 41,
+                "title": "Fear Not, I Am With You"
+            },
+            {
+                "book": "Lamentations",
+                "chapter": 3,
+                "title": "Great Is Your Faithfulness"
+            },
+            {
+                "book": "Romans",
+                "chapter": 8,
+                "title": "Nothing Can Separate Us"
+            },
+            {
+                "book": "James",
+                "chapter": 1,
+                "title": "Trials Produce Perseverance"
+            },
+            {
+                "book": "1 Peter",
+                "chapter": 5,
+                "title": "Cast Your Anxieties on Him"
+            },
+            {
+                "book": "Philippians",
+                "chapter": 4,
+                "title": "Peace That Surpasses Understanding"
+            }
+        ]
+    },
+    {
+        "id": "stronger-christian",
+        "name": "Becoming a Stronger Christian",
+        "description": "Grow in faith, love, and spiritual maturity through the New Testament letters.",
+        "difficulty": "intermediate",
+        "estimatedWeeks": 14,
+        "readings": [
+            {
+                "book": "Romans",
+                "chapter": 12,
+                "title": "Living Sacrifices"
+            },
+            {
+                "book": "1 Corinthians",
+                "chapter": 13,
+                "title": "Love Chapter"
+            },
+            {
+                "book": "Galatians",
+                "chapter": 5,
+                "title": "Fruit of the Spirit"
+            },
+            {
+                "book": "Ephesians",
+                "chapter": 1,
+                "title": "Spiritual Blessings in Christ"
+            },
+            {
+                "book": "Ephesians",
+                "chapter": 2,
+                "title": "Saved by Grace"
+            },
+            {
+                "book": "Ephesians",
+                "chapter": 3,
+                "title": "Prayer for Spiritual Strength"
+            },
+            {
+                "book": "Ephesians",
+                "chapter": 4,
+                "title": "Unity and Maturity"
+            },
+            {
+                "book": "Ephesians",
+                "chapter": 6,
+                "title": "Armor of God"
+            },
+            {
+                "book": "Philippians",
+                "chapter": 2,
+                "title": "Humility of Christ"
+            },
+            {
+                "book": "Philippians",
+                "chapter": 3,
+                "title": "Press On Toward the Goal"
+            },
+            {
+                "book": "Colossians",
+                "chapter": 3,
+                "title": "Set Your Mind on Things Above"
+            },
+            {
+                "book": "1 Thessalonians",
+                "chapter": 5,
+                "title": "Pray Without Ceasing"
+            },
+            {
+                "book": "Hebrews",
+                "chapter": 11,
+                "title": "Heroes of Faith"
+            },
+            {
+                "book": "Hebrews",
+                "chapter": 12,
+                "title": "Run the Race"
+            },
+            {
+                "book": "James",
+                "chapter": 2,
+                "title": "Faith and Works"
+            }
+        ]
+    }
+]

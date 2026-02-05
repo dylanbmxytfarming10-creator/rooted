@@ -1,0 +1,44 @@
+{
+    "anxiety": {
+        "title": "Feeling Anxious",
+        "verse": "Philippians 4:6-7",
+        "verseText": "Do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God. And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus.",
+        "guidedPrayer": "Heavenly Father, I come to You feeling anxious and worried. Thank You that You invite me to bring all my concerns to You. I lay before You [name specific worries]. I confess I've been trying to carry these burdens alone. Help me to trust You completely. Fill me with Your peace that surpasses understanding. Guard my heart and mind in Christ Jesus. Remind me that You are in control and You care for me. In Jesus' name, Amen.",
+        "encouragement": "God doesn't want you to carry your anxieties alone. When you bring your worries to Him in prayer, He promises His peace will guard your heart and mind. You can trust Him with every concern."
+    },
+    "forgiveness": {
+        "title": "Seeking Forgiveness",
+        "verse": "1 John 1:9",
+        "verseText": "If we confess our sins, he is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.",
+        "guidedPrayer": "Father God, I come to You acknowledging my sin. I confess [name specific sins]. I'm sorry for [explain how you've fallen short]. I believe that Jesus died on the cross to pay for my sins. Thank You for Your promise to forgive me and cleanse me. Help me to receive Your forgiveness and forgive myself. Give me the strength to turn away from this sin and walk in Your ways. Thank You for Your unfailing love and mercy. In Jesus' name, Amen.",
+        "encouragement": "God's forgiveness is complete and total. When you confess your sins, He is faithful to forgive you and cleanse you. Don't let guilt keep you from His presence—run to Him, not from Him."
+    },
+    "gratitude": {
+        "title": "Expressing Gratitude",
+        "verse": "1 Thessalonians 5:16-18",
+        "verseText": "Rejoice always, pray without ceasing, give thanks in all circumstances; for this is the will of God in Christ Jesus for you.",
+        "guidedPrayer": "Dear Lord, I come before You with a grateful heart. Thank You for [list specific blessings]. Thank You for Your faithfulness, Your love, and Your provision. Even in difficult times, I choose to give thanks because You are good and Your love endures forever. Help me to cultivate a heart of gratitude and to recognize Your blessings every day. May my life be a testimony of thanksgiving. In Jesus' name, Amen.",
+        "encouragement": "Gratitude transforms our perspective. When we focus on God's blessings and faithfulness, it shifts our hearts from anxiety to peace, from complaint to contentment. Give thanks in all circumstances."
+    },
+    "guidance": {
+        "title": "Seeking Guidance",
+        "verse": "Proverbs 3:5-6",
+        "verseText": "Trust in the LORD with all your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths.",
+        "guidedPrayer": "Lord, I need Your guidance. I'm facing [describe the decision or situation], and I don't know what to do. I confess that I sometimes try to figure things out on my own. Help me to trust You completely and not lean on my own understanding. Give me wisdom and discernment. Open doors that should be opened and close doors that should be closed. I acknowledge You as Lord over every area of my life. Direct my steps according to Your will. In Jesus' name, Amen.",
+        "encouragement": "God promises to direct your paths when you trust Him and acknowledge Him in all your ways. He wants to guide you. Seek Him in prayer, study His Word, and trust that He will show you the way."
+    },
+    "distant": {
+        "title": "Feeling Distant from God",
+        "verse": "James 4:8",
+        "verseText": "Draw near to God, and he will draw near to you.",
+        "guidedPrayer": "Father, I feel distant from You, and I miss the closeness we once had. Forgive me for [name anything that has come between you and God]. I confess that I've allowed [busyness, sin, distractions] to pull me away. I want to draw near to You again. Help me to prioritize time with You. Stir my heart to seek You in prayer and in Your Word. Thank You for Your promise that when I draw near to You, You will draw near to me. Restore the joy of my salvation. In Jesus' name, Amen.",
+        "encouragement": "God is always ready to welcome you back. He hasn't moved away—He's waiting for you to return. When you take one step toward Him, He runs to meet you. Draw near to Him today."
+    },
+    "strength": {
+        "title": "Needing Strength",
+        "verse": "Isaiah 40:31",
+        "verseText": "But they who wait for the LORD shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint.",
+        "guidedPrayer": "Heavenly Father, I'm weary and exhausted. The challenges I'm facing feel overwhelming [name specific struggles]. I confess that I've been trying to do this in my own strength. I need Your strength, Lord. Renew my spirit and give me the endurance to keep going. Help me to wait on You and trust in Your timing. Lift me up like eagles' wings. Thank You that Your strength is made perfect in my weakness. I depend on You. In Jesus' name, Amen.",
+        "encouragement": "When you feel weak, God's strength is made perfect. You don't have to rely on your own power. Wait on the Lord, and He will renew your strength. His grace is sufficient for you."
+    }
+}
